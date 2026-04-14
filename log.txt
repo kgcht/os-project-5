@@ -1,0 +1,2079 @@
+OSS: Launching user_proc PID 6907 slot 0 at time 0:0
+OSS PID:6906 SysClockS: 0 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6907    0        0       
+1      0        0       0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+OSS: P0 requesting R2 at time 0:10000000
+OSS: Granting P0 R2 at time 0:10000000
+OSS: P0 releasing R2 at time 0:20000000
+OSS: P0 requesting R9 at time 0:30000000
+OSS: Granting P0 R9 at time 0:30000000
+OSS: P0 requesting R3 at time 0:40000000
+OSS: Granting P0 R3 at time 0:40000000
+OSS: P0 releasing R3 at time 0:50000000
+OSS: P0 releasing R9 at time 0:60000000
+OSS: P0 requesting R3 at time 0:70000000
+OSS: Granting P0 R3 at time 0:70000000
+OSS: P0 requesting R1 at time 0:80000000
+OSS: Granting P0 R1 at time 0:80000000
+OSS: P0 releasing R1 at time 0:90000000
+OSS: P0 releasing R3 at time 0:100000000
+OSS: P0 requesting R7 at time 0:110000000
+OSS: Granting P0 R7 at time 0:110000000
+OSS: P0 requesting R8 at time 0:120000000
+OSS: Granting P0 R8 at time 0:120000000
+OSS: P0 requesting R5 at time 0:130000000
+OSS: Granting P0 R5 at time 0:130000000
+OSS: P0 requesting R8 at time 0:140000000
+OSS: Granting P0 R8 at time 0:140000000
+OSS: P0 releasing R5 at time 0:150000000
+OSS: P0 releasing R7 at time 0:160000000
+OSS: P0 requesting R4 at time 0:170000000
+OSS: Granting P0 R4 at time 0:170000000
+OSS: P0 releasing R4 at time 0:180000000
+OSS: P0 requesting R5 at time 0:190000000
+OSS: Granting P0 R5 at time 0:190000000
+OSS: P0 requesting R0 at time 0:200000000
+OSS: Granting P0 R0 at time 0:200000000
+OSS: P0 releasing R0 at time 0:210000000
+OSS: P0 releasing R5 at time 0:220000000
+OSS: P0 requesting R8 at time 0:230000000
+OSS: Granting P0 R8 at time 0:230000000
+OSS: P0 requesting R6 at time 0:240000000
+OSS: Granting P0 R6 at time 0:240000000
+OSS: P0 requesting R7 at time 0:250000000
+OSS: Granting P0 R7 at time 0:250000000
+OSS: P0 requesting R3 at time 0:260000000
+OSS: Granting P0 R3 at time 0:260000000
+OSS: P0 requesting R3 at time 0:270000000
+OSS: Granting P0 R3 at time 0:270000000
+OSS: P0 requesting R8 at time 0:280000000
+OSS: Granting P0 R8 at time 0:280000000
+OSS: P0 requesting R4 at time 0:290000000
+OSS: Granting P0 R4 at time 0:290000000
+OSS: P0 requesting R8 at time 0:300000000
+OSS: Granting P0 R8 at time 0:300000000
+OSS: P0 requesting R2 at time 0:310000000
+OSS: Granting P0 R2 at time 0:310000000
+OSS: P0 requesting R4 at time 0:320000000
+OSS: Granting P0 R4 at time 0:320000000
+OSS: P0 requesting R3 at time 0:330000000
+OSS: Granting P0 R3 at time 0:330000000
+OSS: P0 releasing R2 at time 0:340000000
+OSS: P0 releasing R3 at time 0:350000000
+OSS: P0 releasing R3 at time 0:360000000
+OSS: P0 releasing R3 at time 0:370000000
+OSS: P0 releasing R4 at time 0:380000000
+OSS: P0 releasing R4 at time 0:390000000
+OSS: P0 releasing R6 at time 0:400000000
+OSS: P0 requesting R9 at time 0:410000000
+OSS: Granting P0 R9 at time 0:410000000
+OSS: P0 requesting R7 at time 0:420000000
+OSS: Granting P0 R7 at time 0:420000000
+OSS: P0 requesting R0 at time 0:430000000
+OSS: Granting P0 R0 at time 0:430000000
+OSS: P0 requesting R2 at time 0:440000000
+OSS: Granting P0 R2 at time 0:440000000
+OSS: P0 requesting R0 at time 0:450000000
+OSS: Granting P0 R0 at time 0:450000000
+OSS: P0 releasing R0 at time 0:460000000
+OSS: P0 requesting R7 at time 0:470000000
+OSS: Granting P0 R7 at time 0:470000000
+OSS: P0 releasing R0 at time 0:480000000
+OSS: P0 requesting R3 at time 0:490000000
+OSS: Granting P0 R3 at time 0:490000000
+OSS: P0 requesting R5 at time 0:500000000
+OSS: Granting P0 R5 at time 0:500000000
+OSS PID:6906 SysClockS: 0 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6907    0        0       
+1      0        0       0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   4   4   5   4   5   2   0   4   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   1   1   0   1   0   3   5   1   
+OSS: Launching user_proc PID 6908 slot 1 at time 0:500000000
+OSS PID:6906 SysClockS: 0 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6907    0        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+OSS: P0 releasing R2 at time 0:510000000
+OSS: P0 requesting R3 at time 0:520000000
+OSS: Granting P0 R3 at time 0:520000000
+OSS: P0 requesting R7 at time 0:530000000
+OSS: Granting P0 R7 at time 0:530000000
+OSS: P0 releasing R3 at time 0:540000000
+OSS: P0 requesting R0 at time 0:550000000
+OSS: Granting P0 R0 at time 0:550000000
+OSS: P0 requesting R7 at time 0:560000000
+OSS: Granting P0 R7 at time 0:560000000
+OSS: P0 requesting R6 at time 0:570000000
+OSS: Granting P0 R6 at time 0:570000000
+OSS: P0 requesting R0 at time 0:580000000
+OSS: Granting P0 R0 at time 0:580000000
+OSS: P0 requesting R2 at time 0:590000000
+OSS: Granting P0 R2 at time 0:590000000
+OSS: P0 requesting R0 at time 0:600000000
+OSS: Granting P0 R0 at time 0:600000000
+OSS: P0 releasing R0 at time 0:610000000
+OSS: P0 requesting R2 at time 0:620000000
+OSS: Granting P0 R2 at time 0:620000000
+OSS: P0 requesting R9 at time 0:630000000
+OSS: Granting P0 R9 at time 0:630000000
+OSS: P0 releasing R0 at time 0:640000000
+OSS: P0 requesting R6 at time 0:650000000
+OSS: Granting P0 R6 at time 0:650000000
+OSS: P0 requesting R4 at time 0:660000000
+OSS: Granting P0 R4 at time 0:660000000
+OSS: P0 releasing R7 at time 0:670000000
+OSS: P0 releasing R0 at time 0:680000000
+OSS: P0 requesting R5 at time 0:690000000
+OSS: Granting P0 R5 at time 0:690000000
+OSS: P0 requesting R5 at time 0:700000000
+OSS: Granting P0 R5 at time 0:700000000
+OSS: P0 releasing R2 at time 0:710000000
+OSS: P0 releasing R2 at time 0:720000000
+OSS: P0 requesting R5 at time 0:730000000
+OSS: Granting P0 R5 at time 0:730000000
+OSS: P0 requesting R2 at time 0:740000000
+OSS: Granting P0 R2 at time 0:740000000
+OSS: P0 requesting R4 at time 0:750000000
+OSS: Granting P0 R4 at time 0:750000000
+OSS: P0 releasing R2 at time 0:760000000
+OSS: P0 requesting R0 at time 0:770000000
+OSS: Granting P0 R0 at time 0:770000000
+OSS: P0 releasing R0 at time 0:780000000
+OSS: P0 releasing R3 at time 0:790000000
+OSS: P0 requesting R0 at time 0:800000000
+OSS: Granting P0 R0 at time 0:800000000
+OSS: P0 requesting R5 at time 0:810000000
+OSS: Granting P0 R5 at time 0:810000000
+OSS: P0 releasing R0 at time 0:820000000
+OSS: P0 requesting R9 at time 0:830000000
+OSS: Granting P0 R9 at time 0:830000000
+OSS: P0 requesting R4 at time 0:840000000
+OSS: Granting P0 R4 at time 0:840000000
+OSS: P0 releasing R4 at time 0:850000000
+OSS: P0 releasing R4 at time 0:860000000
+OSS: P0 requesting R0 at time 0:870000000
+OSS: Granting P0 R0 at time 0:870000000
+OSS: P0 releasing R0 at time 0:880000000
+OSS: P0 releasing R8 at time 0:890000000
+OSS: P0 releasing R4 at time 0:900000000
+OSS: P0 releasing R5 at time 0:910000000
+OSS: P0 requesting R8 at time 0:920000000
+OSS: Granting P0 R8 at time 0:920000000
+OSS: P0 requesting R9 at time 0:930000000
+OSS: Granting P0 R9 at time 0:930000000
+OSS: P0 requesting R9 at time 0:940000000
+OSS: Granting P0 R9 at time 0:940000000
+OSS: P0 requesting R1 at time 0:950000000
+OSS: Granting P0 R1 at time 0:950000000
+OSS: P0 requesting R0 at time 0:960000000
+OSS: Granting P0 R0 at time 0:960000000
+OSS: P0 releasing R0 at time 0:970000000
+OSS: P0 requesting R0 at time 0:980000000
+OSS: Granting P0 R0 at time 0:980000000
+OSS: P0 requesting R5 at time 0:990000000
+OSS: Granting P0 R5 at time 0:990000000
+OSS: P0 releasing R0 at time 1:0
+OSS PID:6906 SysClockS: 1 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6907    0        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   4   5   5   5   0   3   1   0   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   1   0   0   0   5   2   4   5   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 releasing R5 at time 1:10000000
+OSS: P0 requesting R0 at time 1:20000000
+OSS: Granting P0 R0 at time 1:20000000
+OSS: P0 releasing R0 at time 1:30000000
+OSS: P0 requesting R3 at time 1:40000000
+OSS: Granting P0 R3 at time 1:40000000
+OSS: P0 releasing R1 at time 1:50000000
+OSS: P0 releasing R3 at time 1:60000000
+OSS: P0 requesting R6 at time 1:70000000
+OSS: Granting P0 R6 at time 1:70000000
+OSS: P0 requesting R3 at time 1:80000000
+OSS: Granting P0 R3 at time 1:80000000
+OSS: P0 requesting R2 at time 1:90000000
+OSS: Granting P0 R2 at time 1:90000000
+OSS: P0 releasing R9 at time 1:100000000
+OSS: P0 requesting R7 at time 1:110000000
+OSS: Granting P0 R7 at time 1:110000000
+OSS: P0 requesting R9 at time 1:120000000
+OSS: Granting P0 R9 at time 1:120000000
+OSS: P0 releasing R8 at time 1:130000000
+OSS: P0 releasing R7 at time 1:140000000
+OSS: P0 requesting R8 at time 1:150000000
+OSS: Granting P0 R8 at time 1:150000000
+OSS: P0 releasing R2 at time 1:160000000
+OSS: P0 requesting R6 at time 1:170000000
+OSS: Granting P0 R6 at time 1:170000000
+OSS: P0 releasing R8 at time 1:180000000
+OSS: P0 releasing R3 at time 1:190000000
+OSS: P0 releasing R5 at time 1:200000000
+OSS: P0 releasing R5 at time 1:210000000
+OSS: P0 releasing R5 at time 1:220000000
+OSS: P0 requesting R3 at time 1:230000000
+OSS: Granting P0 R3 at time 1:230000000
+OSS: P0 requesting R3 at time 1:240000000
+OSS: Granting P0 R3 at time 1:240000000
+OSS: P0 requesting R4 at time 1:250000000
+OSS: Granting P0 R4 at time 1:250000000
+OSS: P0 requesting R2 at time 1:260000000
+OSS: Granting P0 R2 at time 1:260000000
+OSS: P0 requesting R6 at time 1:270000000
+OSS: Granting P0 R6 at time 1:270000000
+OSS: P0 requesting R4 at time 1:280000000
+OSS: Granting P0 R4 at time 1:280000000
+OSS: P0 requesting R0 at time 1:290000000
+OSS: Granting P0 R0 at time 1:290000000
+OSS: P0 releasing R0 at time 1:300000000
+OSS: P0 requesting R7 at time 1:310000000
+OSS: Granting P0 R7 at time 1:310000000
+OSS: P0 requesting R8 at time 1:320000000
+OSS: Granting P0 R8 at time 1:320000000
+OSS: P0 releasing R2 at time 1:330000000
+OSS: P0 releasing R7 at time 1:340000000
+OSS: P0 releasing R3 at time 1:350000000
+OSS: P0 requesting R5 at time 1:360000000
+OSS: Granting P0 R5 at time 1:360000000
+OSS: P0 releasing R8 at time 1:370000000
+OSS: P0 releasing R3 at time 1:380000000
+OSS: P0 releasing R9 at time 1:390000000
+OSS: P0 releasing R6 at time 1:400000000
+OSS: P0 requesting R4 at time 1:410000000
+OSS: Granting P0 R4 at time 1:410000000
+OSS: P0 releasing R4 at time 1:420000000
+OSS: P0 requesting R0 at time 1:430000000
+OSS: Granting P0 R0 at time 1:430000000
+OSS: P0 requesting R8 at time 1:440000000
+OSS: Granting P0 R8 at time 1:440000000
+OSS: P0 requesting R3 at time 1:450000000
+OSS: Granting P0 R3 at time 1:450000000
+OSS: P0 requesting R2 at time 1:460000000
+OSS: Granting P0 R2 at time 1:460000000
+OSS: P0 releasing R8 at time 1:470000000
+OSS: P0 releasing R0 at time 1:480000000
+OSS: P0 requesting R7 at time 1:490000000
+OSS: Granting P0 R7 at time 1:490000000
+OSS: P0 releasing R7 at time 1:500000000
+OSS PID:6906 SysClockS: 1 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6907    0        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   4   4   3   3   1   1   1   1   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   1   1   2   2   4   4   4   4   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 requesting R8 at time 1:510000000
+OSS: Granting P0 R8 at time 1:510000000
+OSS: P0 releasing R2 at time 1:520000000
+OSS: P0 releasing R8 at time 1:530000000
+OSS: P0 requesting R0 at time 1:540000000
+OSS: Granting P0 R0 at time 1:540000000
+OSS: P0 requesting R9 at time 1:550000000
+OSS: Granting P0 R9 at time 1:550000000
+OSS: P0 requesting R8 at time 1:560000000
+OSS: Granting P0 R8 at time 1:560000000
+OSS: P0 requesting R1 at time 1:570000000
+OSS: Granting P0 R1 at time 1:570000000
+OSS: P0 requesting R3 at time 1:580000000
+OSS: Granting P0 R3 at time 1:580000000
+OSS: P0 requesting R6 at time 1:590000000
+OSS: Granting P0 R6 at time 1:590000000
+OSS: P0 releasing R0 at time 1:600000000
+OSS: P0 requesting R4 at time 1:610000000
+OSS: Granting P0 R4 at time 1:610000000
+OSS: P0 releasing R6 at time 1:620000000
+OSS: P0 requesting R3 at time 1:630000000
+OSS: Granting P0 R3 at time 1:630000000
+OSS: P0 requesting R5 at time 1:640000000
+OSS: Granting P0 R5 at time 1:640000000
+OSS: P0 requesting R6 at time 1:650000000
+OSS: Granting P0 R6 at time 1:650000000
+OSS: P0 releasing R6 at time 1:660000000
+OSS: P0 releasing R1 at time 1:670000000
+OSS: P0 requesting R4 at time 1:680000000
+OSS: Granting P0 R4 at time 1:680000000
+OSS: P0 requesting R3 at time 1:690000000
+OSS: Granting P0 R3 at time 1:690000000
+OSS: P0 requesting R4 at time 1:700000000
+OSS: Granting P0 R4 at time 1:700000000
+OSS: P0 releasing R4 at time 1:710000000
+OSS: P0 releasing R8 at time 1:720000000
+OSS: P0 requesting R4 at time 1:730000000
+OSS: Granting P0 R4 at time 1:730000000
+OSS: P0 releasing R3 at time 1:740000000
+OSS: P0 releasing R9 at time 1:750000000
+OSS: P0 releasing R3 at time 1:760000000
+OSS: P0 releasing R4 at time 1:770000000
+OSS: P0 releasing R3 at time 1:780000000
+OSS: P0 releasing R3 at time 1:790000000
+OSS: P0 requesting R5 at time 1:800000000
+OSS: Granting P0 R5 at time 1:800000000
+OSS: P0 releasing R4 at time 1:810000000
+OSS: P0 requesting R5 at time 1:820000000
+OSS: Granting P0 R5 at time 1:820000000
+OSS: P0 requesting R0 at time 1:830000000
+OSS: Granting P0 R0 at time 1:830000000
+OSS: P0 requesting R4 at time 1:840000000
+OSS: Granting P0 R4 at time 1:840000000
+OSS: P0 requesting R8 at time 1:850000000
+OSS: Granting P0 R8 at time 1:850000000
+OSS: P0 requesting R3 at time 1:860000000
+OSS: Granting P0 R3 at time 1:860000000
+OSS: P0 releasing R0 at time 1:870000000
+OSS: P0 releasing R3 at time 1:880000000
+OSS: P0 requesting R7 at time 1:890000000
+OSS: Granting P0 R7 at time 1:890000000
+OSS: P0 requesting R2 at time 1:900000000
+OSS: Granting P0 R2 at time 1:900000000
+OSS: P0 requesting R0 at time 1:910000000
+OSS: Granting P0 R0 at time 1:910000000
+OSS: P0 releasing R8 at time 1:920000000
+OSS: P0 requesting R2 at time 1:930000000
+OSS: Granting P0 R2 at time 1:930000000
+OSS: P0 releasing R0 at time 1:940000000
+OSS: P0 releasing R7 at time 1:950000000
+OSS: P0 releasing R2 at time 1:960000000
+OSS: P0 releasing R2 at time 1:970000000
+OSS: P0 requesting R9 at time 1:980000000
+OSS: Granting P0 R9 at time 1:980000000
+OSS: P0 requesting R0 at time 1:990000000
+OSS: Granting P0 R0 at time 1:990000000
+OSS: P0 requesting R2 at time 2:0
+OSS: Granting P0 R2 at time 2:0
+OSS PID:6906 SysClockS: 2 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6907    0        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  4   5   4   5   1   0   1   1   1   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 1   0   1   0   4   5   4   4   4   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 releasing R0 at time 2:10000000
+OSS: P0 releasing R5 at time 2:20000000
+OSS: P0 releasing R2 at time 2:30000000
+OSS: P0 requesting R3 at time 2:40000000
+OSS: Granting P0 R3 at time 2:40000000
+OSS: P0 releasing R3 at time 2:50000000
+OSS: P0 requesting R6 at time 2:60000000
+OSS: Granting P0 R6 at time 2:60000000
+OSS: P0 requesting R4 at time 2:70000000
+OSS: Granting P0 R4 at time 2:70000000
+OSS: P0 releasing R9 at time 2:80000000
+OSS: P0 releasing R4 at time 2:90000000
+OSS: P0 requesting R2 at time 2:100000000
+OSS: Granting P0 R2 at time 2:100000000
+OSS: P0 releasing R2 at time 2:110000000
+OSS: P0 requesting R5 at time 2:120000000
+OSS: Granting P0 R5 at time 2:120000000
+OSS: P0 releasing R4 at time 2:130000000
+OSS: P0 releasing R6 at time 2:140000000
+OSS: P0 requesting R2 at time 2:150000000
+OSS: Granting P0 R2 at time 2:150000000
+OSS: P0 requesting R3 at time 2:160000000
+OSS: Granting P0 R3 at time 2:160000000
+OSS: P0 requesting R6 at time 2:170000000
+OSS: Granting P0 R6 at time 2:170000000
+OSS: P0 requesting R3 at time 2:180000000
+OSS: Granting P0 R3 at time 2:180000000
+OSS: P0 releasing R2 at time 2:190000000
+OSS: P0 releasing R3 at time 2:200000000
+OSS: P0 releasing R3 at time 2:210000000
+OSS: P0 requesting R7 at time 2:220000000
+OSS: Granting P0 R7 at time 2:220000000
+OSS: P0 releasing R4 at time 2:230000000
+OSS: P0 releasing R4 at time 2:240000000
+OSS: P0 releasing R4 at time 2:250000000
+OSS: P0 requesting R8 at time 2:260000000
+OSS: Granting P0 R8 at time 2:260000000
+OSS: P0 releasing R7 at time 2:270000000
+OSS: P0 releasing R5 at time 2:280000000
+OSS: P0 requesting R5 at time 2:290000000
+OSS: Granting P0 R5 at time 2:290000000
+OSS: P0 releasing R5 at time 2:300000000
+OSS: P0 requesting R9 at time 2:310000000
+OSS: Granting P0 R9 at time 2:310000000
+OSS: P0 releasing R5 at time 2:320000000
+OSS: P0 releasing R9 at time 2:330000000
+OSS: P0 requesting R7 at time 2:340000000
+OSS: Granting P0 R7 at time 2:340000000
+OSS: P0 requesting R2 at time 2:350000000
+OSS: Granting P0 R2 at time 2:350000000
+OSS: P0 releasing R2 at time 2:360000000
+OSS: P0 releasing R5 at time 2:370000000
+OSS: P0 requesting R3 at time 2:380000000
+OSS: Granting P0 R3 at time 2:380000000
+OSS: P0 releasing R3 at time 2:390000000
+OSS: P0 requesting R4 at time 2:400000000
+OSS: Granting P0 R4 at time 2:400000000
+OSS: P0 releasing R4 at time 2:410000000
+OSS: P0 releasing R5 at time 2:420000000
+OSS: P0 requesting R2 at time 2:430000000
+OSS: Granting P0 R2 at time 2:430000000
+OSS: P0 requesting R1 at time 2:440000000
+OSS: Granting P0 R1 at time 2:440000000
+OSS: P0 releasing R1 at time 2:450000000
+OSS: P0 requesting R1 at time 2:460000000
+OSS: Granting P0 R1 at time 2:460000000
+OSS: P0 requesting R4 at time 2:470000000
+OSS: Granting P0 R4 at time 2:470000000
+OSS: P0 releasing R1 at time 2:480000000
+OSS: P0 releasing R2 at time 2:490000000
+OSS: P0 releasing R8 at time 2:500000000
+OSS PID:6906 SysClockS: 2 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6907    0        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   5   5   4   4   0   0   1   1   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   0   0   1   1   5   5   4   4   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 requesting R0 at time 2:510000000
+OSS: Granting P0 R0 at time 2:510000000
+OSS: P0 requesting R1 at time 2:520000000
+OSS: Granting P0 R1 at time 2:520000000
+OSS: P0 requesting R2 at time 2:530000000
+OSS: Granting P0 R2 at time 2:530000000
+OSS: P0 releasing R6 at time 2:540000000
+OSS: P0 releasing R0 at time 2:550000000
+OSS: P0 requesting R6 at time 2:560000000
+OSS: Granting P0 R6 at time 2:560000000
+OSS: P0 requesting R1 at time 2:570000000
+OSS: Granting P0 R1 at time 2:570000000
+OSS: P0 requesting R3 at time 2:580000000
+OSS: Granting P0 R3 at time 2:580000000
+OSS: P0 requesting R5 at time 2:590000000
+OSS: Granting P0 R5 at time 2:590000000
+OSS: P0 releasing R1 at time 2:600000000
+OSS: P0 releasing R1 at time 2:610000000
+OSS: P0 releasing R6 at time 2:620000000
+OSS: P0 requesting R3 at time 2:630000000
+OSS: Granting P0 R3 at time 2:630000000
+OSS: P0 releasing R2 at time 2:640000000
+OSS: P0 requesting R9 at time 2:650000000
+OSS: Granting P0 R9 at time 2:650000000
+OSS: P0 releasing R9 at time 2:660000000
+OSS: P0 requesting R0 at time 2:670000000
+OSS: Granting P0 R0 at time 2:670000000
+OSS: P0 requesting R5 at time 2:680000000
+OSS: Granting P0 R5 at time 2:680000000
+OSS: P0 requesting R2 at time 2:690000000
+OSS: Granting P0 R2 at time 2:690000000
+OSS: P0 releasing R0 at time 2:700000000
+OSS: P0 requesting R6 at time 2:710000000
+OSS: Granting P0 R6 at time 2:710000000
+OSS: P0 releasing R2 at time 2:720000000
+OSS: P0 releasing R3 at time 2:730000000
+OSS: P0 requesting R4 at time 2:740000000
+OSS: Granting P0 R4 at time 2:740000000
+OSS: P0 releasing R7 at time 2:750000000
+OSS: P0 requesting R8 at time 2:760000000
+OSS: Granting P0 R8 at time 2:760000000
+OSS: P0 releasing R3 at time 2:770000000
+OSS: P0 releasing R4 at time 2:780000000
+OSS: P0 releasing R4 at time 2:790000000
+OSS: P0 requesting R1 at time 2:800000000
+OSS: Granting P0 R1 at time 2:800000000
+OSS: P0 releasing R1 at time 2:810000000
+OSS: P0 releasing R5 at time 2:820000000
+OSS: P0 requesting R9 at time 2:830000000
+OSS: Granting P0 R9 at time 2:830000000
+OSS: P0 requesting R5 at time 2:840000000
+OSS: Granting P0 R5 at time 2:840000000
+OSS: P0 releasing R6 at time 2:850000000
+OSS: P0 requesting R5 at time 2:860000000
+OSS: Granting P0 R5 at time 2:860000000
+OSS: P0 requesting R6 at time 2:870000000
+OSS: Granting P0 R6 at time 2:870000000
+OSS: P0 releasing R8 at time 2:880000000
+OSS: P0 releasing R5 at time 2:890000000
+OSS: P0 requesting R1 at time 2:900000000
+OSS: Granting P0 R1 at time 2:900000000
+OSS: P0 requesting R8 at time 2:910000000
+OSS: Granting P0 R8 at time 2:910000000
+OSS: P0 releasing R9 at time 2:920000000
+OSS: P0 requesting R0 at time 2:930000000
+OSS: Granting P0 R0 at time 2:930000000
+OSS: P0 requesting R9 at time 2:940000000
+OSS: Granting P0 R9 at time 2:940000000
+OSS: P0 releasing R8 at time 2:950000000
+OSS: P0 releasing R6 at time 2:960000000
+OSS: P0 releasing R0 at time 2:970000000
+OSS: P0 requesting R2 at time 2:980000000
+OSS: Granting P0 R2 at time 2:980000000
+OSS: P0 requesting R1 at time 2:990000000
+OSS: Granting P0 R1 at time 2:990000000
+OSS: P0 releasing R9 at time 3:0
+OSS PID:6906 SysClockS: 3 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6907    0        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   3   4   5   5   2   1   1   1   1   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   2   1   0   0   3   4   4   4   4   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 requesting R2 at time 3:10000000
+OSS: Granting P0 R2 at time 3:10000000
+OSS: P0 requesting R3 at time 3:20000000
+OSS: Granting P0 R3 at time 3:20000000
+OSS: P0 requesting R3 at time 3:30000000
+OSS: Granting P0 R3 at time 3:30000000
+OSS: P0 releasing R1 at time 3:40000000
+OSS: P0 releasing R1 at time 3:50000000
+OSS: P0 releasing R2 at time 3:60000000
+OSS: P0 releasing R2 at time 3:70000000
+OSS: P0 releasing R3 at time 3:80000000
+OSS: P0 requesting R4 at time 3:90000000
+OSS: Granting P0 R4 at time 3:90000000
+OSS: P0 requesting R8 at time 3:100000000
+OSS: Granting P0 R8 at time 3:100000000
+OSS: P0 requesting R6 at time 3:110000000
+OSS: Granting P0 R6 at time 3:110000000
+OSS: P0 releasing R3 at time 3:120000000
+OSS: P0 requesting R7 at time 3:130000000
+OSS: Granting P0 R7 at time 3:130000000
+OSS: P0 releasing R4 at time 3:140000000
+OSS: P0 releasing R5 at time 3:150000000
+OSS: P0 releasing R7 at time 3:160000000
+OSS: P0 releasing R5 at time 3:170000000
+OSS: P0 requesting R0 at time 3:180000000
+OSS: Granting P0 R0 at time 3:180000000
+OSS: P0 requesting R3 at time 3:190000000
+OSS: Granting P0 R3 at time 3:190000000
+OSS: P0 releasing R0 at time 3:200000000
+OSS: P0 requesting R2 at time 3:210000000
+OSS: Granting P0 R2 at time 3:210000000
+OSS: P0 releasing R8 at time 3:220000000
+OSS: P0 releasing R2 at time 3:230000000
+OSS: P0 requesting R4 at time 3:240000000
+OSS: Granting P0 R4 at time 3:240000000
+OSS: P0 requesting R3 at time 3:250000000
+OSS: Granting P0 R3 at time 3:250000000
+OSS: P0 releasing R3 at time 3:260000000
+OSS: P0 requesting R7 at time 3:270000000
+OSS: Granting P0 R7 at time 3:270000000
+OSS: P0 requesting R5 at time 3:280000000
+OSS: Granting P0 R5 at time 3:280000000
+OSS: P0 releasing R3 at time 3:290000000
+OSS: P0 releasing R4 at time 3:300000000
+OSS: P0 releasing R5 at time 3:310000000
+OSS: P0 requesting R1 at time 3:320000000
+OSS: Granting P0 R1 at time 3:320000000
+OSS: P0 requesting R8 at time 3:330000000
+OSS: Granting P0 R8 at time 3:330000000
+OSS: P0 requesting R5 at time 3:340000000
+OSS: Granting P0 R5 at time 3:340000000
+OSS: P0 releasing R1 at time 3:350000000
+OSS: P0 requesting R2 at time 3:360000000
+OSS: Granting P0 R2 at time 3:360000000
+OSS: P0 requesting R4 at time 3:370000000
+OSS: Granting P0 R4 at time 3:370000000
+OSS: P0 releasing R8 at time 3:380000000
+OSS: P0 releasing R6 at time 3:390000000
+OSS: P0 requesting R9 at time 3:400000000
+OSS: Granting P0 R9 at time 3:400000000
+OSS: P0 requesting R8 at time 3:410000000
+OSS: Granting P0 R8 at time 3:410000000
+OSS: P0 requesting R1 at time 3:420000000
+OSS: Granting P0 R1 at time 3:420000000
+OSS: P0 releasing R1 at time 3:430000000
+OSS: P0 releasing R8 at time 3:440000000
+OSS: P0 requesting R1 at time 3:450000000
+OSS: Granting P0 R1 at time 3:450000000
+OSS: P0 releasing R1 at time 3:460000000
+OSS: P0 requesting R4 at time 3:470000000
+OSS: Granting P0 R4 at time 3:470000000
+OSS: P0 requesting R4 at time 3:480000000
+OSS: Granting P0 R4 at time 3:480000000
+OSS: P0 requesting R5 at time 3:490000000
+OSS: Granting P0 R5 at time 3:490000000
+OSS: P0 requesting R4 at time 3:500000000
+OSS: Granting P0 R4 at time 3:500000000
+OSS PID:6906 SysClockS: 3 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6907    0        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   4   5   1   2   1   0   1   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   1   0   4   3   4   5   4   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 requesting R6 at time 3:510000000
+OSS: Granting P0 R6 at time 3:510000000
+OSS: P0 requesting R2 at time 3:520000000
+OSS: Granting P0 R2 at time 3:520000000
+OSS: P0 requesting R5 at time 3:530000000
+OSS: Granting P0 R5 at time 3:530000000
+OSS: P0 requesting R3 at time 3:540000000
+OSS: Granting P0 R3 at time 3:540000000
+OSS: P0 requesting R5 at time 3:550000000
+OSS: Granting P0 R5 at time 3:550000000
+OSS: P0 releasing R6 at time 3:560000000
+OSS: P0 releasing R7 at time 3:570000000
+OSS: P0 requesting R6 at time 3:580000000
+OSS: Granting P0 R6 at time 3:580000000
+OSS: P0 releasing R6 at time 3:590000000
+OSS: P0 requesting R8 at time 3:600000000
+OSS: Granting P0 R8 at time 3:600000000
+OSS: P0 requesting R3 at time 3:610000000
+OSS: Granting P0 R3 at time 3:610000000
+OSS: P0 releasing R2 at time 3:620000000
+OSS: P0 releasing R9 at time 3:630000000
+OSS: P0 releasing R2 at time 3:640000000
+OSS: P0 releasing R5 at time 3:650000000
+OSS: P0 releasing R3 at time 3:660000000
+OSS: P0 releasing R3 at time 3:670000000
+OSS: P0 releasing R4 at time 3:680000000
+OSS: P0 PID 6907 terminating at time 3:690000000
+OSS: Launching user_proc PID 6909 slot 0 at time 3:690000000
+OSS PID:6906 SysClockS: 3 SysclockNano: 690000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+OSS: P0 requesting R8 at time 3:700000000
+OSS: Granting P0 R8 at time 3:700000000
+OSS: P0 requesting R4 at time 3:710000000
+OSS: Granting P0 R4 at time 3:710000000
+OSS: P0 requesting R7 at time 3:720000000
+OSS: Granting P0 R7 at time 3:720000000
+OSS: P0 requesting R0 at time 3:730000000
+OSS: Granting P0 R0 at time 3:730000000
+OSS: P0 requesting R9 at time 3:740000000
+OSS: Granting P0 R9 at time 3:740000000
+OSS: P0 requesting R2 at time 3:750000000
+OSS: Granting P0 R2 at time 3:750000000
+OSS: P0 requesting R6 at time 3:760000000
+OSS: Granting P0 R6 at time 3:760000000
+OSS: P0 requesting R4 at time 3:770000000
+OSS: Granting P0 R4 at time 3:770000000
+OSS: P0 requesting R0 at time 3:780000000
+OSS: Granting P0 R0 at time 3:780000000
+OSS: P0 requesting R1 at time 3:790000000
+OSS: Granting P0 R1 at time 3:790000000
+OSS: P0 releasing R0 at time 3:800000000
+OSS: P0 requesting R7 at time 3:810000000
+OSS: Granting P0 R7 at time 3:810000000
+OSS: P0 requesting R3 at time 3:820000000
+OSS: Granting P0 R3 at time 3:820000000
+OSS: P0 requesting R7 at time 3:830000000
+OSS: Granting P0 R7 at time 3:830000000
+OSS: P0 requesting R1 at time 3:840000000
+OSS: Granting P0 R1 at time 3:840000000
+OSS: P0 requesting R7 at time 3:850000000
+OSS: Granting P0 R7 at time 3:850000000
+OSS: P0 requesting R9 at time 3:860000000
+OSS: Granting P0 R9 at time 3:860000000
+OSS: P0 releasing R0 at time 3:870000000
+OSS: P0 requesting R4 at time 3:880000000
+OSS: Granting P0 R4 at time 3:880000000
+OSS: P0 requesting R4 at time 3:890000000
+OSS: Granting P0 R4 at time 3:890000000
+OSS: P0 requesting R7 at time 3:900000000
+OSS: Granting P0 R7 at time 3:900000000
+OSS: P0 requesting R2 at time 3:910000000
+OSS: Granting P0 R2 at time 3:910000000
+OSS: P0 requesting R0 at time 3:920000000
+OSS: Granting P0 R0 at time 3:920000000
+OSS: P0 releasing R0 at time 3:930000000
+OSS: P0 requesting R6 at time 3:940000000
+OSS: Granting P0 R6 at time 3:940000000
+OSS: P0 releasing R1 at time 3:950000000
+OSS: P0 releasing R1 at time 3:960000000
+OSS: P0 releasing R2 at time 3:970000000
+OSS: P0 releasing R2 at time 3:980000000
+OSS: P0 requesting R0 at time 3:990000000
+OSS: Granting P0 R0 at time 3:990000000
+OSS: P0 releasing R0 at time 4:0
+OSS PID:6906 SysClockS: 4 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   5   4   1   5   3   0   4   3   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   0   1   4   0   2   5   1   2   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 requesting R6 at time 4:10000000
+OSS: Granting P0 R6 at time 4:10000000
+OSS: P0 releasing R7 at time 4:20000000
+OSS: P0 requesting R5 at time 4:30000000
+OSS: Granting P0 R5 at time 4:30000000
+OSS: P0 requesting R3 at time 4:40000000
+OSS: Granting P0 R3 at time 4:40000000
+OSS: P0 releasing R3 at time 4:50000000
+OSS: P0 releasing R3 at time 4:60000000
+OSS: P0 requesting R1 at time 4:70000000
+OSS: Granting P0 R1 at time 4:70000000
+OSS: P0 requesting R6 at time 4:80000000
+OSS: Granting P0 R6 at time 4:80000000
+OSS: P0 releasing R1 at time 4:90000000
+OSS: P0 requesting R5 at time 4:100000000
+OSS: Granting P0 R5 at time 4:100000000
+OSS: P0 releasing R4 at time 4:110000000
+OSS: P0 requesting R6 at time 4:120000000
+OSS: Granting P0 R6 at time 4:120000000
+OSS: P0 releasing R4 at time 4:130000000
+OSS: P0 requesting R9 at time 4:140000000
+OSS: Granting P0 R9 at time 4:140000000
+OSS: P0 requesting R8 at time 4:150000000
+OSS: Granting P0 R8 at time 4:150000000
+OSS: P0 requesting R2 at time 4:160000000
+OSS: Granting P0 R2 at time 4:160000000
+OSS: P0 requesting R1 at time 4:170000000
+OSS: Granting P0 R1 at time 4:170000000
+OSS: P0 requesting R7 at time 4:180000000
+OSS: Granting P0 R7 at time 4:180000000
+OSS: P0 requesting R1 at time 4:190000000
+OSS: Granting P0 R1 at time 4:190000000
+OSS: P0 requesting R8 at time 4:200000000
+OSS: Granting P0 R8 at time 4:200000000
+OSS: P0 requesting R8 at time 4:210000000
+OSS: Granting P0 R8 at time 4:210000000
+OSS: P0 requesting R9 at time 4:220000000
+OSS: Granting P0 R9 at time 4:220000000
+OSS: P0 releasing R7 at time 4:230000000
+OSS: P0 releasing R1 at time 4:240000000
+OSS: P0 releasing R1 at time 4:250000000
+OSS: P0 releasing R2 at time 4:260000000
+OSS: P0 requesting R2 at time 4:270000000
+OSS: Granting P0 R2 at time 4:270000000
+OSS: P0 releasing R2 at time 4:280000000
+OSS: P0 releasing R4 at time 4:290000000
+OSS: P0 requesting R0 at time 4:300000000
+OSS: Granting P0 R0 at time 4:300000000
+OSS: P0 requesting R7 at time 4:310000000
+OSS: Granting P0 R7 at time 4:310000000
+OSS: P0 requesting R1 at time 4:320000000
+OSS: Granting P0 R1 at time 4:320000000
+OSS: P0 requesting R4 at time 4:330000000
+OSS: Granting P0 R4 at time 4:330000000
+OSS: P0 releasing R0 at time 4:340000000
+OSS: P0 releasing R1 at time 4:350000000
+OSS: P0 requesting R1 at time 4:360000000
+OSS: Granting P0 R1 at time 4:360000000
+OSS: P0 releasing R6 at time 4:370000000
+OSS: P0 releasing R7 at time 4:380000000
+OSS: P0 releasing R1 at time 4:390000000
+OSS: P0 requesting R3 at time 4:400000000
+OSS: Granting P0 R3 at time 4:400000000
+OSS: P0 releasing R3 at time 4:410000000
+OSS: P0 requesting R3 at time 4:420000000
+OSS: Granting P0 R3 at time 4:420000000
+OSS: P0 releasing R3 at time 4:430000000
+OSS: P0 releasing R4 at time 4:440000000
+OSS: P0 requesting R8 at time 4:450000000
+OSS: Granting P0 R8 at time 4:450000000
+OSS: P0 requesting R4 at time 4:460000000
+OSS: Granting P0 R4 at time 4:460000000
+OSS: P0 releasing R4 at time 4:470000000
+OSS: P0 requesting R0 at time 4:480000000
+OSS: Granting P0 R0 at time 4:480000000
+OSS: P0 releasing R0 at time 4:490000000
+OSS: P0 requesting R2 at time 4:500000000
+OSS: Granting P0 R2 at time 4:500000000
+OSS PID:6906 SysClockS: 4 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   4   5   4   3   1   1   0   1   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   1   0   1   2   4   4   5   4   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 requesting R5 at time 4:510000000
+OSS: Granting P0 R5 at time 4:510000000
+OSS: P0 requesting R3 at time 4:520000000
+OSS: Granting P0 R3 at time 4:520000000
+OSS: P0 requesting R3 at time 4:530000000
+OSS: Granting P0 R3 at time 4:530000000
+OSS: P0 releasing R2 at time 4:540000000
+OSS: P0 requesting R7 at time 4:550000000
+OSS: Granting P0 R7 at time 4:550000000
+OSS: P0 requesting R1 at time 4:560000000
+OSS: Granting P0 R1 at time 4:560000000
+OSS: P0 releasing R1 at time 4:570000000
+OSS: P0 requesting R1 at time 4:580000000
+OSS: Granting P0 R1 at time 4:580000000
+OSS: P0 requesting R0 at time 4:590000000
+OSS: Granting P0 R0 at time 4:590000000
+OSS: P0 releasing R0 at time 4:600000000
+OSS: P0 requesting R5 at time 4:610000000
+OSS: Granting P0 R5 at time 4:610000000
+OSS: P0 releasing R1 at time 4:620000000
+OSS: P0 releasing R3 at time 4:630000000
+OSS: P0 requesting R6 at time 4:640000000
+OSS: Granting P0 R6 at time 4:640000000
+OSS: P0 releasing R6 at time 4:650000000
+OSS: P0 releasing R3 at time 4:660000000
+OSS: P0 requesting R6 at time 4:670000000
+OSS: Granting P0 R6 at time 4:670000000
+OSS: P0 requesting R0 at time 4:680000000
+OSS: Granting P0 R0 at time 4:680000000
+OSS: P0 requesting R2 at time 4:690000000
+OSS: Granting P0 R2 at time 4:690000000
+OSS: P0 releasing R0 at time 4:700000000
+OSS: P0 releasing R7 at time 4:710000000
+OSS: P0 releasing R2 at time 4:720000000
+OSS: P0 releasing R4 at time 4:730000000
+OSS: P0 requesting R2 at time 4:740000000
+OSS: Granting P0 R2 at time 4:740000000
+OSS: P0 releasing R2 at time 4:750000000
+OSS: P0 requesting R5 at time 4:760000000
+OSS: Granting P0 R5 at time 4:760000000
+OSS: P0 requesting R4 at time 4:770000000
+OSS: Granting P0 R4 at time 4:770000000
+OSS: P0 releasing R5 at time 4:780000000
+OSS: P0 requesting R3 at time 4:790000000
+OSS: Granting P0 R3 at time 4:790000000
+OSS: P0 requesting R2 at time 4:800000000
+OSS: Granting P0 R2 at time 4:800000000
+OSS: P0 requesting R2 at time 4:810000000
+OSS: Granting P0 R2 at time 4:810000000
+OSS: P0 requesting R2 at time 4:820000000
+OSS: Granting P0 R2 at time 4:820000000
+OSS: P0 releasing R2 at time 4:830000000
+OSS: P0 releasing R2 at time 4:840000000
+OSS: P0 requesting R5 at time 4:850000000
+OSS: Granting P0 R5 at time 4:850000000
+OSS: P0 requesting R1 at time 4:860000000
+OSS: Granting P0 R1 at time 4:860000000
+OSS: P0 requesting R0 at time 4:870000000
+OSS: Granting P0 R0 at time 4:870000000
+OSS: P0 requesting R3 at time 4:880000000
+OSS: Granting P0 R3 at time 4:880000000
+OSS: P0 releasing R5 at time 4:890000000
+OSS: P0 releasing R6 at time 4:900000000
+OSS: P0 releasing R0 at time 4:910000000
+OSS: P0 requesting R4 at time 4:920000000
+OSS: Granting P0 R4 at time 4:920000000
+OSS: P0 requesting R7 at time 4:930000000
+OSS: Granting P0 R7 at time 4:930000000
+OSS: P0 requesting R0 at time 4:940000000
+OSS: Granting P0 R0 at time 4:940000000
+OSS: P0 releasing R0 at time 4:950000000
+OSS: P0 releasing R7 at time 4:960000000
+OSS: P0 requesting R3 at time 4:970000000
+OSS: Granting P0 R3 at time 4:970000000
+OSS: P0 requesting R5 at time 4:980000000
+OSS: Granting P0 R5 at time 4:980000000
+OSS: P0 releasing R1 at time 4:990000000
+OSS: P0 requesting R9 at time 5:0
+OSS: Granting P0 R9 at time 5:0
+OSS PID:6906 SysClockS: 5 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   4   2   3   0   1   1   0   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   1   3   2   5   4   4   5   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 requesting R7 at time 5:10000000
+OSS: Granting P0 R7 at time 5:10000000
+OSS: P0 releasing R7 at time 5:20000000
+OSS: P0 releasing R5 at time 5:30000000
+OSS: P0 releasing R9 at time 5:40000000
+OSS: P0 releasing R2 at time 5:50000000
+OSS: P0 releasing R3 at time 5:60000000
+OSS: P0 releasing R8 at time 5:70000000
+OSS: P0 releasing R3 at time 5:80000000
+OSS: P0 requesting R8 at time 5:90000000
+OSS: Granting P0 R8 at time 5:90000000
+OSS: P0 releasing R3 at time 5:100000000
+OSS: P0 requesting R4 at time 5:110000000
+OSS: Granting P0 R4 at time 5:110000000
+OSS: P0 releasing R4 at time 5:120000000
+OSS: P0 requesting R5 at time 5:130000000
+OSS: Granting P0 R5 at time 5:130000000
+OSS: P0 requesting R3 at time 5:140000000
+OSS: Granting P0 R3 at time 5:140000000
+OSS: P0 releasing R8 at time 5:150000000
+OSS: P0 requesting R6 at time 5:160000000
+OSS: Granting P0 R6 at time 5:160000000
+OSS: P0 requesting R4 at time 5:170000000
+OSS: Granting P0 R4 at time 5:170000000
+OSS: P0 requesting R4 at time 5:180000000
+OSS: Granting P0 R4 at time 5:180000000
+OSS: P0 requesting R2 at time 5:190000000
+OSS: Granting P0 R2 at time 5:190000000
+OSS: P0 releasing R5 at time 5:200000000
+OSS: P0 requesting R4 at time 5:210000000
+OSS: Granting P0 R4 at time 5:210000000
+OSS: P0 releasing R2 at time 5:220000000
+OSS: P0 requesting R7 at time 5:230000000
+OSS: Granting P0 R7 at time 5:230000000
+OSS: P0 requesting R9 at time 5:240000000
+OSS: Granting P0 R9 at time 5:240000000
+OSS: P0 releasing R3 at time 5:250000000
+OSS: P0 releasing R4 at time 5:260000000
+OSS: P0 releasing R9 at time 5:270000000
+OSS: P0 releasing R4 at time 5:280000000
+OSS: P0 releasing R4 at time 5:290000000
+OSS: P0 requesting R5 at time 5:300000000
+OSS: Granting P0 R5 at time 5:300000000
+OSS: P0 releasing R4 at time 5:310000000
+OSS: P0 releasing R4 at time 5:320000000
+OSS: P0 requesting R2 at time 5:330000000
+OSS: Granting P0 R2 at time 5:330000000
+OSS: P0 requesting R8 at time 5:340000000
+OSS: Granting P0 R8 at time 5:340000000
+OSS: P0 releasing R2 at time 5:350000000
+OSS: P0 releasing R5 at time 5:360000000
+OSS: P0 requesting R3 at time 5:370000000
+OSS: Granting P0 R3 at time 5:370000000
+OSS: P0 releasing R6 at time 5:380000000
+OSS: P0 requesting R9 at time 5:390000000
+OSS: Granting P0 R9 at time 5:390000000
+OSS: P0 releasing R3 at time 5:400000000
+OSS: P0 requesting R1 at time 5:410000000
+OSS: Granting P0 R1 at time 5:410000000
+OSS: P0 requesting R6 at time 5:420000000
+OSS: Granting P0 R6 at time 5:420000000
+OSS: P0 requesting R3 at time 5:430000000
+OSS: Granting P0 R3 at time 5:430000000
+OSS: P0 requesting R1 at time 5:440000000
+OSS: Granting P0 R1 at time 5:440000000
+OSS: P0 requesting R1 at time 5:450000000
+OSS: Granting P0 R1 at time 5:450000000
+OSS: P0 requesting R0 at time 5:460000000
+OSS: Granting P0 R0 at time 5:460000000
+OSS: P0 releasing R8 at time 5:470000000
+OSS: P0 releasing R0 at time 5:480000000
+OSS: P0 requesting R4 at time 5:490000000
+OSS: Granting P0 R4 at time 5:490000000
+OSS: P0 releasing R1 at time 5:500000000
+OSS PID:6906 SysClockS: 5 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   3   5   4   4   1   0   0   1   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   2   0   1   1   4   5   5   4   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 releasing R7 at time 5:510000000
+OSS: P0 releasing R6 at time 5:520000000
+OSS: P0 requesting R1 at time 5:530000000
+OSS: Granting P0 R1 at time 5:530000000
+OSS: P0 releasing R9 at time 5:540000000
+OSS: P0 requesting R5 at time 5:550000000
+OSS: Granting P0 R5 at time 5:550000000
+OSS: P0 releasing R5 at time 5:560000000
+OSS: P0 requesting R1 at time 5:570000000
+OSS: Granting P0 R1 at time 5:570000000
+OSS: P0 requesting R9 at time 5:580000000
+OSS: Granting P0 R9 at time 5:580000000
+OSS: P0 releasing R9 at time 5:590000000
+OSS: P0 releasing R1 at time 5:600000000
+OSS: P0 requesting R0 at time 5:610000000
+OSS: Granting P0 R0 at time 5:610000000
+OSS: P0 requesting R6 at time 5:620000000
+OSS: Granting P0 R6 at time 5:620000000
+OSS: P0 releasing R0 at time 5:630000000
+OSS: P0 requesting R0 at time 5:640000000
+OSS: Granting P0 R0 at time 5:640000000
+OSS: P0 requesting R9 at time 5:650000000
+OSS: Granting P0 R9 at time 5:650000000
+OSS: P0 releasing R6 at time 5:660000000
+OSS: P0 releasing R0 at time 5:670000000
+OSS: P0 releasing R1 at time 5:680000000
+OSS: P0 requesting R4 at time 5:690000000
+OSS: Granting P0 R4 at time 5:690000000
+OSS: P0 requesting R2 at time 5:700000000
+OSS: Granting P0 R2 at time 5:700000000
+OSS: P0 requesting R5 at time 5:710000000
+OSS: Granting P0 R5 at time 5:710000000
+OSS: P0 requesting R4 at time 5:720000000
+OSS: Granting P0 R4 at time 5:720000000
+OSS: P0 releasing R1 at time 5:730000000
+OSS: P0 releasing R9 at time 5:740000000
+OSS: P0 releasing R5 at time 5:750000000
+OSS: P0 requesting R8 at time 5:760000000
+OSS: Granting P0 R8 at time 5:760000000
+OSS: P0 requesting R9 at time 5:770000000
+OSS: Granting P0 R9 at time 5:770000000
+OSS: P0 releasing R1 at time 5:780000000
+OSS: P0 releasing R9 at time 5:790000000
+OSS: P0 requesting R6 at time 5:800000000
+OSS: Granting P0 R6 at time 5:800000000
+OSS: P0 requesting R5 at time 5:810000000
+OSS: Granting P0 R5 at time 5:810000000
+OSS: P0 requesting R3 at time 5:820000000
+OSS: Granting P0 R3 at time 5:820000000
+OSS: P0 requesting R1 at time 5:830000000
+OSS: Granting P0 R1 at time 5:830000000
+OSS: P0 requesting R4 at time 5:840000000
+OSS: Granting P0 R4 at time 5:840000000
+OSS: P0 releasing R1 at time 5:850000000
+OSS: P0 requesting R9 at time 5:860000000
+OSS: Granting P0 R9 at time 5:860000000
+OSS: P0 requesting R0 at time 5:870000000
+OSS: Granting P0 R0 at time 5:870000000
+OSS: P0 requesting R3 at time 5:880000000
+OSS: Granting P0 R3 at time 5:880000000
+OSS: P0 releasing R0 at time 5:890000000
+OSS: P0 requesting R7 at time 5:900000000
+OSS: Granting P0 R7 at time 5:900000000
+OSS: P0 requesting R4 at time 5:910000000
+OSS: Granting P0 R4 at time 5:910000000
+OSS: P0 requesting R2 at time 5:920000000
+OSS: Granting P0 R2 at time 5:920000000
+OSS: P0 releasing R7 at time 5:930000000
+OSS: P0 requesting R1 at time 5:940000000
+OSS: Granting P0 R1 at time 5:940000000
+OSS: P0 requesting R7 at time 5:950000000
+OSS: Granting P0 R7 at time 5:950000000
+OSS: P0 releasing R5 at time 5:960000000
+OSS: P0 requesting R5 at time 5:970000000
+OSS: Granting P0 R5 at time 5:970000000
+OSS: P0 releasing R1 at time 5:980000000
+OSS: P0 releasing R2 at time 5:990000000
+OSS: P0 releasing R8 at time 6:0
+OSS PID:6906 SysClockS: 6 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   4   2   0   0   0   0   1   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   1   3   5   5   5   5   4   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 releasing R4 at time 6:10000000
+OSS: P0 releasing R2 at time 6:20000000
+OSS: P0 requesting R2 at time 6:30000000
+OSS: Granting P0 R2 at time 6:30000000
+OSS: P0 releasing R2 at time 6:40000000
+OSS: P0 requesting R2 at time 6:50000000
+OSS: Granting P0 R2 at time 6:50000000
+OSS: P0 releasing R5 at time 6:60000000
+OSS: P0 releasing R7 at time 6:70000000
+OSS: P0 requesting R2 at time 6:80000000
+OSS: Granting P0 R2 at time 6:80000000
+OSS: P0 requesting R2 at time 6:90000000
+OSS: Granting P0 R2 at time 6:90000000
+OSS: P0 releasing R2 at time 6:100000000
+OSS: P0 requesting R1 at time 6:110000000
+OSS: Granting P0 R1 at time 6:110000000
+OSS: P0 requesting R8 at time 6:120000000
+OSS: Granting P0 R8 at time 6:120000000
+OSS: P0 requesting R2 at time 6:130000000
+OSS: Granting P0 R2 at time 6:130000000
+OSS: P0 releasing R9 at time 6:140000000
+OSS: P0 requesting R9 at time 6:150000000
+OSS: Granting P0 R9 at time 6:150000000
+OSS: P0 releasing R1 at time 6:160000000
+OSS: P0 releasing R2 at time 6:170000000
+OSS: P0 requesting R2 at time 6:180000000
+OSS: Granting P0 R2 at time 6:180000000
+OSS: P0 releasing R2 at time 6:190000000
+OSS: P0 requesting R5 at time 6:200000000
+OSS: Granting P0 R5 at time 6:200000000
+OSS: P0 releasing R8 at time 6:210000000
+OSS: P0 releasing R6 at time 6:220000000
+OSS: P0 releasing R5 at time 6:230000000
+OSS: P0 releasing R2 at time 6:240000000
+OSS: P0 requesting R4 at time 6:250000000
+OSS: Granting P0 R4 at time 6:250000000
+OSS: P0 releasing R2 at time 6:260000000
+OSS: P0 requesting R7 at time 6:270000000
+OSS: Granting P0 R7 at time 6:270000000
+OSS: P0 requesting R8 at time 6:280000000
+OSS: Granting P0 R8 at time 6:280000000
+OSS: P0 releasing R3 at time 6:290000000
+OSS: P0 releasing R3 at time 6:300000000
+OSS: P0 releasing R3 at time 6:310000000
+OSS: P0 releasing R7 at time 6:320000000
+OSS: P0 releasing R8 at time 6:330000000
+OSS: P0 requesting R2 at time 6:340000000
+OSS: Granting P0 R2 at time 6:340000000
+OSS: P0 releasing R2 at time 6:350000000
+OSS: P0 requesting R5 at time 6:360000000
+OSS: Granting P0 R5 at time 6:360000000
+OSS: P0 requesting R2 at time 6:370000000
+OSS: Granting P0 R2 at time 6:370000000
+OSS: P0 releasing R5 at time 6:380000000
+OSS: P0 releasing R2 at time 6:390000000
+OSS: P0 releasing R4 at time 6:400000000
+OSS: P0 releasing R4 at time 6:410000000
+OSS: P0 releasing R4 at time 6:420000000
+OSS: P0 requesting R8 at time 6:430000000
+OSS: Granting P0 R8 at time 6:430000000
+OSS: P0 releasing R4 at time 6:440000000
+OSS: P0 releasing R4 at time 6:450000000
+OSS: P0 releasing R5 at time 6:460000000
+OSS: P0 releasing R5 at time 6:470000000
+OSS: P0 requesting R2 at time 6:480000000
+OSS: Granting P0 R2 at time 6:480000000
+OSS: P0 releasing R2 at time 6:490000000
+OSS: P0 requesting R0 at time 6:500000000
+OSS: Granting P0 R0 at time 6:500000000
+OSS PID:6906 SysClockS: 6 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  4   5   5   5   5   3   1   1   0   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 1   0   0   0   0   2   4   4   5   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 releasing R0 at time 6:510000000
+OSS: P0 requesting R2 at time 6:520000000
+OSS: Granting P0 R2 at time 6:520000000
+OSS: P0 releasing R2 at time 6:530000000
+OSS: P0 requesting R7 at time 6:540000000
+OSS: Granting P0 R7 at time 6:540000000
+OSS: P0 releasing R5 at time 6:550000000
+OSS: P0 requesting R1 at time 6:560000000
+OSS: Granting P0 R1 at time 6:560000000
+OSS: P0 releasing R1 at time 6:570000000
+OSS: P0 releasing R7 at time 6:580000000
+OSS: P0 requesting R2 at time 6:590000000
+OSS: Granting P0 R2 at time 6:590000000
+OSS: P0 requesting R4 at time 6:600000000
+OSS: Granting P0 R4 at time 6:600000000
+OSS: P0 requesting R7 at time 6:610000000
+OSS: Granting P0 R7 at time 6:610000000
+OSS: P0 releasing R2 at time 6:620000000
+OSS: P0 requesting R3 at time 6:630000000
+OSS: Granting P0 R3 at time 6:630000000
+OSS: P0 releasing R3 at time 6:640000000
+OSS: P0 requesting R3 at time 6:650000000
+OSS: Granting P0 R3 at time 6:650000000
+OSS: P0 releasing R3 at time 6:660000000
+OSS: P0 releasing R9 at time 6:670000000
+OSS: P0 requesting R2 at time 6:680000000
+OSS: Granting P0 R2 at time 6:680000000
+OSS: P0 requesting R3 at time 6:690000000
+OSS: Granting P0 R3 at time 6:690000000
+OSS: P0 requesting R2 at time 6:700000000
+OSS: Granting P0 R2 at time 6:700000000
+OSS: P0 requesting R3 at time 6:710000000
+OSS: Granting P0 R3 at time 6:710000000
+OSS: P0 requesting R5 at time 6:720000000
+OSS: Granting P0 R5 at time 6:720000000
+OSS: P0 releasing R2 at time 6:730000000
+OSS: P0 requesting R6 at time 6:740000000
+OSS: Granting P0 R6 at time 6:740000000
+OSS: P0 requesting R5 at time 6:750000000
+OSS: Granting P0 R5 at time 6:750000000
+OSS: P0 requesting R4 at time 6:760000000
+OSS: Granting P0 R4 at time 6:760000000
+OSS: P0 requesting R5 at time 6:770000000
+OSS: Granting P0 R5 at time 6:770000000
+OSS: P0 requesting R5 at time 6:780000000
+OSS: Granting P0 R5 at time 6:780000000
+OSS: P0 requesting R2 at time 6:790000000
+OSS: Granting P0 R2 at time 6:790000000
+OSS: P0 requesting R0 at time 6:800000000
+OSS: Granting P0 R0 at time 6:800000000
+OSS: P0 releasing R0 at time 6:810000000
+OSS: P0 requesting R3 at time 6:820000000
+OSS: Granting P0 R3 at time 6:820000000
+OSS: P0 releasing R6 at time 6:830000000
+OSS: P0 releasing R8 at time 6:840000000
+OSS: P0 releasing R2 at time 6:850000000
+OSS: P0 releasing R2 at time 6:860000000
+OSS: P0 releasing R3 at time 6:870000000
+OSS: P0 releasing R3 at time 6:880000000
+OSS: P0 requesting R1 at time 6:890000000
+OSS: Granting P0 R1 at time 6:890000000
+OSS: P0 requesting R1 at time 6:900000000
+OSS: Granting P0 R1 at time 6:900000000
+OSS: P0 requesting R8 at time 6:910000000
+OSS: Granting P0 R8 at time 6:910000000
+OSS: P0 releasing R1 at time 6:920000000
+OSS: P0 releasing R5 at time 6:930000000
+OSS: P0 releasing R1 at time 6:940000000
+OSS: P0 requesting R9 at time 6:950000000
+OSS: Granting P0 R9 at time 6:950000000
+OSS: P0 releasing R3 at time 6:960000000
+OSS: P0 requesting R1 at time 6:970000000
+OSS: Granting P0 R1 at time 6:970000000
+OSS: P0 releasing R1 at time 6:980000000
+OSS: P0 requesting R4 at time 6:990000000
+OSS: Granting P0 R4 at time 6:990000000
+OSS: P0 releasing R4 at time 7:0
+OSS PID:6906 SysClockS: 7 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   5   5   3   1   1   0   0   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   0   0   2   4   4   5   5   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 releasing R9 at time 7:10000000
+OSS: P0 releasing R4 at time 7:20000000
+OSS: P0 releasing R4 at time 7:30000000
+OSS: P0 releasing R5 at time 7:40000000
+OSS: P0 requesting R3 at time 7:50000000
+OSS: Granting P0 R3 at time 7:50000000
+OSS: P0 releasing R7 at time 7:60000000
+OSS: P0 requesting R9 at time 7:70000000
+OSS: Granting P0 R9 at time 7:70000000
+OSS: P0 requesting R4 at time 7:80000000
+OSS: Granting P0 R4 at time 7:80000000
+OSS: P0 requesting R3 at time 7:90000000
+OSS: Granting P0 R3 at time 7:90000000
+OSS: P0 requesting R1 at time 7:100000000
+OSS: Granting P0 R1 at time 7:100000000
+OSS: P0 requesting R5 at time 7:110000000
+OSS: Granting P0 R5 at time 7:110000000
+OSS: P0 releasing R1 at time 7:120000000
+OSS: P0 releasing R8 at time 7:130000000
+OSS: P0 releasing R9 at time 7:140000000
+OSS: P0 releasing R3 at time 7:150000000
+OSS: P0 requesting R1 at time 7:160000000
+OSS: Granting P0 R1 at time 7:160000000
+OSS: P0 requesting R0 at time 7:170000000
+OSS: Granting P0 R0 at time 7:170000000
+OSS: P0 requesting R4 at time 7:180000000
+OSS: Granting P0 R4 at time 7:180000000
+OSS: P0 releasing R0 at time 7:190000000
+OSS: P0 requesting R4 at time 7:200000000
+OSS: Granting P0 R4 at time 7:200000000
+OSS: P0 requesting R1 at time 7:210000000
+OSS: Granting P0 R1 at time 7:210000000
+OSS: P0 requesting R8 at time 7:220000000
+OSS: Granting P0 R8 at time 7:220000000
+OSS: P0 requesting R1 at time 7:230000000
+OSS: Granting P0 R1 at time 7:230000000
+OSS: P0 releasing R1 at time 7:240000000
+OSS: P0 releasing R1 at time 7:250000000
+OSS: P0 releasing R1 at time 7:260000000
+OSS: P0 requesting R2 at time 7:270000000
+OSS: Granting P0 R2 at time 7:270000000
+OSS: P0 requesting R2 at time 7:280000000
+OSS: Granting P0 R2 at time 7:280000000
+OSS: P0 requesting R0 at time 7:290000000
+OSS: Granting P0 R0 at time 7:290000000
+OSS: P0 requesting R5 at time 7:300000000
+OSS: Granting P0 R5 at time 7:300000000
+OSS: P0 releasing R0 at time 7:310000000
+OSS: P0 requesting R0 at time 7:320000000
+OSS: Granting P0 R0 at time 7:320000000
+OSS: P0 requesting R3 at time 7:330000000
+OSS: Granting P0 R3 at time 7:330000000
+OSS: P0 requesting R3 at time 7:340000000
+OSS: Granting P0 R3 at time 7:340000000
+OSS: P0 requesting R4 at time 7:350000000
+OSS: Granting P0 R4 at time 7:350000000
+OSS: P0 releasing R0 at time 7:360000000
+OSS: P0 releasing R2 at time 7:370000000
+OSS: P0 requesting R6 at time 7:380000000
+OSS: Granting P0 R6 at time 7:380000000
+OSS: P0 releasing R2 at time 7:390000000
+OSS: P0 requesting R9 at time 7:400000000
+OSS: Granting P0 R9 at time 7:400000000
+OSS: P0 releasing R3 at time 7:410000000
+OSS: P0 releasing R8 at time 7:420000000
+OSS: P0 releasing R3 at time 7:430000000
+OSS: P0 releasing R3 at time 7:440000000
+OSS: P0 requesting R4 at time 7:450000000
+OSS: Granting P0 R4 at time 7:450000000
+OSS: P0 requesting R1 at time 7:460000000
+OSS: Granting P0 R1 at time 7:460000000
+OSS: P0 requesting R0 at time 7:470000000
+OSS: Granting P0 R0 at time 7:470000000
+OSS: P0 requesting R1 at time 7:480000000
+OSS: Granting P0 R1 at time 7:480000000
+OSS: P0 releasing R4 at time 7:490000000
+OSS: P0 requesting R7 at time 7:500000000
+OSS: Granting P0 R7 at time 7:500000000
+OSS PID:6906 SysClockS: 7 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  4   3   5   5   1   0   0   0   1   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 1   2   0   0   4   5   5   5   4   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 releasing R0 at time 7:510000000
+OSS: P0 releasing R1 at time 7:520000000
+OSS: P0 requesting R8 at time 7:530000000
+OSS: Granting P0 R8 at time 7:530000000
+OSS: P0 requesting R0 at time 7:540000000
+OSS: Granting P0 R0 at time 7:540000000
+OSS: P0 releasing R0 at time 7:550000000
+OSS: P0 releasing R1 at time 7:560000000
+OSS: P0 requesting R4 at time 7:570000000
+OSS: Granting P0 R4 at time 7:570000000
+OSS: P0 releasing R4 at time 7:580000000
+OSS: P0 releasing R4 at time 7:590000000
+OSS: P0 releasing R4 at time 7:600000000
+OSS: P0 requesting R2 at time 7:610000000
+OSS: Granting P0 R2 at time 7:610000000
+OSS: P0 requesting R4 at time 7:620000000
+OSS: Granting P0 R4 at time 7:620000000
+OSS: P0 releasing R2 at time 7:630000000
+OSS: P0 requesting R3 at time 7:640000000
+OSS: Granting P0 R3 at time 7:640000000
+OSS: P0 releasing R3 at time 7:650000000
+OSS: P0 releasing R4 at time 7:660000000
+OSS: P0 releasing R4 at time 7:670000000
+OSS: P0 releasing R4 at time 7:680000000
+OSS: P0 requesting R4 at time 7:690000000
+OSS: Granting P0 R4 at time 7:690000000
+OSS: P0 requesting R3 at time 7:700000000
+OSS: Granting P0 R3 at time 7:700000000
+OSS: P0 requesting R1 at time 7:710000000
+OSS: Granting P0 R1 at time 7:710000000
+OSS: P0 releasing R1 at time 7:720000000
+OSS: P0 releasing R3 at time 7:730000000
+OSS: P0 releasing R5 at time 7:740000000
+OSS: P0 requesting R3 at time 7:750000000
+OSS: Granting P0 R3 at time 7:750000000
+OSS: P0 releasing R6 at time 7:760000000
+OSS: P0 releasing R9 at time 7:770000000
+OSS: P0 releasing R8 at time 7:780000000
+OSS: P0 requesting R5 at time 7:790000000
+OSS: Granting P0 R5 at time 7:790000000
+OSS: P0 releasing R3 at time 7:800000000
+OSS: P0 releasing R4 at time 7:810000000
+OSS: P0 requesting R8 at time 7:820000000
+OSS: Granting P0 R8 at time 7:820000000
+OSS: P0 requesting R1 at time 7:830000000
+OSS: Granting P0 R1 at time 7:830000000
+OSS: P0 requesting R3 at time 7:840000000
+OSS: Granting P0 R3 at time 7:840000000
+OSS: P0 releasing R1 at time 7:850000000
+OSS: P0 releasing R8 at time 7:860000000
+OSS: P0 requesting R6 at time 7:870000000
+OSS: Granting P0 R6 at time 7:870000000
+OSS: P0 releasing R5 at time 7:880000000
+OSS: P0 requesting R8 at time 7:890000000
+OSS: Granting P0 R8 at time 7:890000000
+OSS: P0 requesting R1 at time 7:900000000
+OSS: Granting P0 R1 at time 7:900000000
+OSS: P0 requesting R4 at time 7:910000000
+OSS: Granting P0 R4 at time 7:910000000
+OSS: P0 requesting R0 at time 7:920000000
+OSS: Granting P0 R0 at time 7:920000000
+OSS: P0 releasing R0 at time 7:930000000
+OSS: P0 requesting R1 at time 7:940000000
+OSS: Granting P0 R1 at time 7:940000000
+OSS: P0 releasing R6 at time 7:950000000
+OSS: P0 requesting R1 at time 7:960000000
+OSS: Granting P0 R1 at time 7:960000000
+OSS: P0 requesting R5 at time 7:970000000
+OSS: Granting P0 R5 at time 7:970000000
+OSS: P0 requesting R9 at time 7:980000000
+OSS: Granting P0 R9 at time 7:980000000
+OSS: P0 releasing R8 at time 7:990000000
+OSS: P0 releasing R9 at time 8:0
+OSS PID:6906 SysClockS: 8 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   2   5   4   4   0   1   0   1   1   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   3   0   1   1   5   4   5   4   4   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 releasing R1 at time 8:10000000
+OSS: P0 requesting R1 at time 8:20000000
+OSS: Granting P0 R1 at time 8:20000000
+OSS: P0 requesting R9 at time 8:30000000
+OSS: Granting P0 R9 at time 8:30000000
+OSS: P0 releasing R1 at time 8:40000000
+OSS: P0 requesting R6 at time 8:50000000
+OSS: Granting P0 R6 at time 8:50000000
+OSS: P0 releasing R1 at time 8:60000000
+OSS: P0 releasing R5 at time 8:70000000
+OSS: P0 releasing R1 at time 8:80000000
+OSS: P0 requesting R2 at time 8:90000000
+OSS: Granting P0 R2 at time 8:90000000
+OSS: P0 requesting R3 at time 8:100000000
+OSS: Granting P0 R3 at time 8:100000000
+OSS: P0 releasing R6 at time 8:110000000
+OSS: P0 requesting R4 at time 8:120000000
+OSS: Granting P0 R4 at time 8:120000000
+OSS: P0 requesting R0 at time 8:130000000
+OSS: Granting P0 R0 at time 8:130000000
+OSS: P0 requesting R8 at time 8:140000000
+OSS: Granting P0 R8 at time 8:140000000
+OSS: P0 requesting R2 at time 8:150000000
+OSS: Granting P0 R2 at time 8:150000000
+OSS: P0 requesting R1 at time 8:160000000
+OSS: Granting P0 R1 at time 8:160000000
+OSS: P0 requesting R0 at time 8:170000000
+OSS: Granting P0 R0 at time 8:170000000
+OSS: P0 requesting R4 at time 8:180000000
+OSS: Granting P0 R4 at time 8:180000000
+OSS: P0 releasing R0 at time 8:190000000
+OSS: P0 releasing R8 at time 8:200000000
+OSS: P0 requesting R5 at time 8:210000000
+OSS: Granting P0 R5 at time 8:210000000
+OSS: P0 requesting R4 at time 8:220000000
+OSS: Granting P0 R4 at time 8:220000000
+OSS: P0 requesting R8 at time 8:230000000
+OSS: Granting P0 R8 at time 8:230000000
+OSS: P0 releasing R0 at time 8:240000000
+OSS: P0 requesting R3 at time 8:250000000
+OSS: Granting P0 R3 at time 8:250000000
+OSS: P0 releasing R5 at time 8:260000000
+OSS: P0 releasing R7 at time 8:270000000
+OSS: P0 requesting R6 at time 8:280000000
+OSS: Granting P0 R6 at time 8:280000000
+OSS: P0 requesting R7 at time 8:290000000
+OSS: Granting P0 R7 at time 8:290000000
+OSS: P0 releasing R9 at time 8:300000000
+OSS: P0 releasing R1 at time 8:310000000
+OSS: P0 requesting R1 at time 8:320000000
+OSS: Granting P0 R1 at time 8:320000000
+OSS: P0 requesting R5 at time 8:330000000
+OSS: Granting P0 R5 at time 8:330000000
+OSS: P0 releasing R6 at time 8:340000000
+OSS: P0 requesting R0 at time 8:350000000
+OSS: Granting P0 R0 at time 8:350000000
+OSS: P0 requesting R6 at time 8:360000000
+OSS: Granting P0 R6 at time 8:360000000
+OSS: P0 releasing R6 at time 8:370000000
+OSS: P0 requesting R0 at time 8:380000000
+OSS: Granting P0 R0 at time 8:380000000
+OSS: P0 requesting R6 at time 8:390000000
+OSS: Granting P0 R6 at time 8:390000000
+OSS: P0 releasing R5 at time 8:400000000
+OSS: P0 requesting R5 at time 8:410000000
+OSS: Granting P0 R5 at time 8:410000000
+OSS: P0 requesting R4 at time 8:420000000
+OSS: Granting P0 R4 at time 8:420000000
+OSS: P0 releasing R8 at time 8:430000000
+OSS: P0 requesting R2 at time 8:440000000
+OSS: Granting P0 R2 at time 8:440000000
+OSS: P0 releasing R6 at time 8:450000000
+OSS: P0 requesting R1 at time 8:460000000
+OSS: Granting P0 R1 at time 8:460000000
+OSS: P0 releasing R4 at time 8:470000000
+OSS: P0 requesting R0 at time 8:480000000
+OSS: Granting P0 R0 at time 8:480000000
+OSS: P0 releasing R0 at time 8:490000000
+OSS: P0 releasing R7 at time 8:500000000
+OSS PID:6906 SysClockS: 8 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  3   3   2   2   1   0   1   1   1   1   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 2   2   3   3   4   5   4   4   4   4   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 requesting R9 at time 8:510000000
+OSS: Granting P0 R9 at time 8:510000000
+OSS: P0 releasing R9 at time 8:520000000
+OSS: P0 releasing R0 at time 8:530000000
+OSS: P0 requesting R2 at time 8:540000000
+OSS: Granting P0 R2 at time 8:540000000
+OSS: P0 requesting R4 at time 8:550000000
+OSS: Granting P0 R4 at time 8:550000000
+OSS: P0 releasing R0 at time 8:560000000
+OSS: P0 releasing R1 at time 8:570000000
+OSS: P0 requesting R9 at time 8:580000000
+OSS: Granting P0 R9 at time 8:580000000
+OSS: P0 releasing R1 at time 8:590000000
+OSS: P0 requesting R3 at time 8:600000000
+OSS: Granting P0 R3 at time 8:600000000
+OSS: P0 requesting R3 at time 8:610000000
+OSS: Granting P0 R3 at time 8:610000000
+OSS: P0 requesting R6 at time 8:620000000
+OSS: Granting P0 R6 at time 8:620000000
+OSS: P0 releasing R2 at time 8:630000000
+OSS: P0 releasing R6 at time 8:640000000
+OSS: P0 releasing R3 at time 8:650000000
+OSS: P0 requesting R2 at time 8:660000000
+OSS: Granting P0 R2 at time 8:660000000
+OSS: P0 releasing R5 at time 8:670000000
+OSS: P0 requesting R3 at time 8:680000000
+OSS: Granting P0 R3 at time 8:680000000
+OSS: P0 requesting R1 at time 8:690000000
+OSS: Granting P0 R1 at time 8:690000000
+OSS: P0 requesting R8 at time 8:700000000
+OSS: Granting P0 R8 at time 8:700000000
+OSS: P0 requesting R1 at time 8:710000000
+OSS: Granting P0 R1 at time 8:710000000
+OSS: P0 releasing R3 at time 8:720000000
+OSS: P0 requesting R3 at time 8:730000000
+OSS: Granting P0 R3 at time 8:730000000
+OSS: P0 releasing R9 at time 8:740000000
+OSS: P0 releasing R3 at time 8:750000000
+OSS: P0 releasing R1 at time 8:760000000
+OSS: P0 releasing R1 at time 8:770000000
+OSS: P0 requesting R5 at time 8:780000000
+OSS: Granting P0 R5 at time 8:780000000
+OSS: P0 requesting R3 at time 8:790000000
+OSS: Granting P0 R3 at time 8:790000000
+OSS: P0 releasing R2 at time 8:800000000
+OSS: P0 releasing R2 at time 8:810000000
+OSS: P0 releasing R8 at time 8:820000000
+OSS: P0 requesting R2 at time 8:830000000
+OSS: Granting P0 R2 at time 8:830000000
+OSS: P0 releasing R3 at time 8:840000000
+OSS: P0 requesting R1 at time 8:850000000
+OSS: Granting P0 R1 at time 8:850000000
+OSS: P0 requesting R7 at time 8:860000000
+OSS: Granting P0 R7 at time 8:860000000
+OSS: P0 requesting R6 at time 8:870000000
+OSS: Granting P0 R6 at time 8:870000000
+OSS: P0 releasing R1 at time 8:880000000
+OSS: P0 requesting R8 at time 8:890000000
+OSS: Granting P0 R8 at time 8:890000000
+OSS: P0 requesting R1 at time 8:900000000
+OSS: Granting P0 R1 at time 8:900000000
+OSS: P0 releasing R1 at time 8:910000000
+OSS: P0 releasing R7 at time 8:920000000
+OSS: P0 releasing R2 at time 8:930000000
+OSS: P0 requesting R2 at time 8:940000000
+OSS: Granting P0 R2 at time 8:940000000
+OSS: P0 requesting R9 at time 8:950000000
+OSS: Granting P0 R9 at time 8:950000000
+OSS: P0 releasing R6 at time 8:960000000
+OSS: P0 releasing R2 at time 8:970000000
+OSS: P0 releasing R8 at time 8:980000000
+OSS: P0 requesting R6 at time 8:990000000
+OSS: Granting P0 R6 at time 8:990000000
+OSS: P0 requesting R8 at time 9:0
+OSS: Granting P0 R8 at time 9:0
+OSS PID:6906 SysClockS: 9 SysclockNano: 0
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   3   1   0   0   0   1   0   0   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   2   4   5   5   5   4   5   5   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 requesting R0 at time 9:10000000
+OSS: Granting P0 R0 at time 9:10000000
+OSS: P0 releasing R0 at time 9:20000000
+OSS: P0 releasing R4 at time 9:30000000
+OSS: P0 releasing R5 at time 9:40000000
+OSS: P0 releasing R2 at time 9:50000000
+OSS: P0 requesting R2 at time 9:60000000
+OSS: Granting P0 R2 at time 9:60000000
+OSS: P0 requesting R0 at time 9:70000000
+OSS: Granting P0 R0 at time 9:70000000
+OSS: P0 requesting R7 at time 9:80000000
+OSS: Granting P0 R7 at time 9:80000000
+OSS: P0 releasing R0 at time 9:90000000
+OSS: P0 requesting R4 at time 9:100000000
+OSS: Granting P0 R4 at time 9:100000000
+OSS: P0 releasing R6 at time 9:110000000
+OSS: P0 releasing R7 at time 9:120000000
+OSS: P0 releasing R8 at time 9:130000000
+OSS: P0 releasing R2 at time 9:140000000
+OSS: P0 requesting R3 at time 9:150000000
+OSS: Granting P0 R3 at time 9:150000000
+OSS: P0 requesting R0 at time 9:160000000
+OSS: Granting P0 R0 at time 9:160000000
+OSS: P0 requesting R7 at time 9:170000000
+OSS: Granting P0 R7 at time 9:170000000
+OSS: P0 releasing R0 at time 9:180000000
+OSS: P0 releasing R2 at time 9:190000000
+OSS: P0 requesting R2 at time 9:200000000
+OSS: Granting P0 R2 at time 9:200000000
+OSS: P0 releasing R3 at time 9:210000000
+OSS: P0 releasing R4 at time 9:220000000
+OSS: P0 requesting R6 at time 9:230000000
+OSS: Granting P0 R6 at time 9:230000000
+OSS: P0 releasing R2 at time 9:240000000
+OSS: P0 releasing R3 at time 9:250000000
+OSS: P0 requesting R2 at time 9:260000000
+OSS: Granting P0 R2 at time 9:260000000
+OSS: P0 requesting R5 at time 9:270000000
+OSS: Granting P0 R5 at time 9:270000000
+OSS: P0 releasing R2 at time 9:280000000
+OSS: P0 requesting R1 at time 9:290000000
+OSS: Granting P0 R1 at time 9:290000000
+OSS: P0 requesting R2 at time 9:300000000
+OSS: Granting P0 R2 at time 9:300000000
+OSS: P0 releasing R1 at time 9:310000000
+OSS: P0 releasing R2 at time 9:320000000
+OSS: P0 releasing R7 at time 9:330000000
+OSS: P0 releasing R3 at time 9:340000000
+OSS: P0 requesting R3 at time 9:350000000
+OSS: Granting P0 R3 at time 9:350000000
+OSS: P0 requesting R7 at time 9:360000000
+OSS: Granting P0 R7 at time 9:360000000
+OSS: P0 releasing R3 at time 9:370000000
+OSS: P0 releasing R3 at time 9:380000000
+OSS: P0 requesting R0 at time 9:390000000
+OSS: Granting P0 R0 at time 9:390000000
+OSS: P0 releasing R0 at time 9:400000000
+OSS: P0 requesting R3 at time 9:410000000
+OSS: Granting P0 R3 at time 9:410000000
+OSS: P0 releasing R3 at time 9:420000000
+OSS: P0 releasing R7 at time 9:430000000
+OSS: P0 requesting R1 at time 9:440000000
+OSS: Granting P0 R1 at time 9:440000000
+OSS: P0 requesting R7 at time 9:450000000
+OSS: Granting P0 R7 at time 9:450000000
+OSS: P0 releasing R6 at time 9:460000000
+OSS: P0 releasing R1 at time 9:470000000
+OSS: P0 releasing R3 at time 9:480000000
+OSS: P0 releasing R4 at time 9:490000000
+OSS: P0 releasing R9 at time 9:500000000
+OSS PID:6906 SysClockS: 9 SysclockNano: 500000000
+Process Table:
+Entry  Occupied PID     StartS   Blocked 
+0      1        6909    3        0       
+1      1        6908    0        0       
+2      0        0       0        0       
+3      0        0       0        0       
+4      0        0       0        0       
+5      0        0       0        0       
+6      0        0       0        0       
+7      0        0       0        0       
+8      0        0       0        0       
+9      0        0       0        0       
+10     0        0       0        0       
+11     0        0       0        0       
+12     0        0       0        0       
+13     0        0       0        0       
+14     0        0       0        0       
+15     0        0       0        0       
+16     0        0       0        0       
+17     0        0       0        0       
+Resources available:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+  5   5   5   5   2   0   1   0   1   1   
+Resources allocated:
+  R0  R1  R2  R3  R4  R5  R6  R7  R8  R9  
+P0 0   0   0   0   3   5   4   5   4   4   
+P1 0   0   0   0   0   0   0   0   0   0   
+OSS: P0 releasing R5 at time 9:510000000
+OSS: P0 requesting R9 at time 9:520000000
+OSS: Granting P0 R9 at time 9:520000000
+OSS: P0 releasing R4 at time 9:530000000
+OSS: P0 releasing R7 at time 9:540000000
+OSS: P0 requesting R3 at time 9:550000000
+OSS: Granting P0 R3 at time 9:550000000
+OSS: P0 releasing R3 at time 9:560000000
+OSS: P0 requesting R7 at time 9:570000000
+OSS: Granting P0 R7 at time 9:570000000
+OSS: P0 requesting R8 at time 9:580000000
+OSS: Granting P0 R8 at time 9:580000000
+OSS: P0 releasing R9 at time 9:590000000
+OSS: P0 releasing R8 at time 9:600000000
+OSS: P0 requesting R1 at time 9:610000000
+OSS: Granting P0 R1 at time 9:610000000
+OSS: P0 releasing R7 at time 9:620000000
+OSS: P0 requesting R5 at time 9:630000000
+OSS: Granting P0 R5 at time 9:630000000
+OSS: P0 requesting R7 at time 9:640000000
+OSS: Granting P0 R7 at time 9:640000000
+OSS: P0 releasing R7 at time 9:650000000
+OSS: P0 releasing R5 at time 9:660000000
+OSS: P0 releasing R1 at time 9:670000000
+OSS: P0 PID 6909 terminating at time 9:680000000
+OSS: P1 PID 6908 terminating at time 9:690000000
+
+=== OSS Final Report ===
+Total processes launched : 3
+Total resource requests : 969
+Granted immediately : 506 (52.22%)
+Deadlock detection runs : 9
+Processes killed for deadlock: 0
