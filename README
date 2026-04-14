@@ -1,5 +1,5 @@
 Name: Kayla Gaynor
-Date: March 15, 2026
+Date: April 14, 2026
 Environment: Linux, vim/nano, opsys server
 
 How to compile the project:
@@ -7,6 +7,9 @@ How to compile the project:
 
 How to run the project:
   ./oss [-h] [-n proc] [-s simul] [-t timelimitForChildren] [-i fractionOfSecond] [-f logfile]
+
+Example of how to run the project:
+  ./oss -n 3 -s 2 -t 4 -i 0.6 -f log.txt
 
 Options:
 -h    Print help message
@@ -17,27 +20,32 @@ Options:
 -f logfile    Log file for oss output (default: oss.log)
 
 Project Description:
-This project adds message passing (System V message queues) to the P2 process simulator.
-Oss launches worker children and coordinates them via a message queue in round-robin order.
-Workers block on msgrcv until oss sends them a turnm then check the simulated clock and reply with 1 (still running) or 0 (terminating). The process table is now local to oss (not shared memory).
-The clock is still in shared memory. oss terminates after 60 real seconds (SIGALRM) or when all workers have finished.
+This project implements resource management with deadlock detection. Oss maintains a resource table with 10 resource classes and 5 instances each.
+User processes request and release resources via message queues.
+When a resource is unavailable, the process is blocked until it becomes available.
+Oss runs deadlock detection every simulated second using a resource allocation graph approach.
+If deadlock is detected, oss kills one of the deadlocked processes to resolve it.
+Oss terminates after 5 real seconds or when all processes have finished.
 
 Outstanding issues:
 None known.
 
 Files:
 - oss.c: Operating system simulator (parent process)
-- worker.c: Worker process (child process)
-- shared.h: Shared definitions header
+- user_proc.c: User process (child process)
+- resource.h: Shared header defining resource constants and structures
 - Makefile: Build configuration
 - README: This file
 
+How to clean:
+  make clean
+
 Generative AI used: Claude
 Prompts used:
-- "Explanation of message queue round-robin coordination"
-- "Can you help me with the structure of oss file?"
+- "How do I implement deadlock detection?"
+- "My resource table display is showing wrong values"
 
 I found AI to be helpful in assisting with this project. 
-Claude explained key concepts including the round-robin cooridnation loop, and dynamic clock incrementing. 
-It also assisted with structuring parts of my code properly. 
+Claude explained resource management concepts such as deadlock detection using the banker's algorithm approach, and how to implement
+blocked queues for resource waiting.
 I understand how all the parts of my code work and was able to test and verify the functionality independently.
